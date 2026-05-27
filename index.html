@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — Salaire Net &amp; TJM</title>
+<meta name="description" content="Politique de confidentialité de l'application Salaire Net &amp; TJM : aucune collecte de données, application 100 % hors ligne.">
+<style>
+  :root {
+    --navy: #1E3A5F;
+    --navy-light: #2D5180;
+    --green: #00C896;
+    --ink: #1A1A1A;
+    --muted: #5F6B7A;
+    --bg: #EDF1F6;
+    --card: #FFFFFF;
+    --border: #E2E8F0;
+    --shadow: rgba(30, 58, 95, 0.08);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── En-tête ─────────────────────────────────────────── */
+  header {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 56px 24px 48px;
+    text-align: center;
+  }
+  .logo-mark {
+    width: 64px; height: 64px;
+    margin: 0 auto 20px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 18px;
+    font-size: 34px; font-weight: 600;
+    color: var(--green);
+  }
+  header h1 {
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+  }
+  header .subtitle {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    opacity: 0.85;
+    letter-spacing: 0.02em;
+  }
+  header .app-name { color: var(--green); }
+
+  /* ── Conteneur ───────────────────────────────────────── */
+  main {
+    max-width: 760px;
+    margin: -28px auto 0;
+    padding: 0 20px 80px;
+  }
+  .sheet {
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow: 0 12px 40px var(--shadow);
+    padding: clamp(28px, 5vw, 56px);
+  }
+
+  .updated {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.82rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* ── Placeholder visible ─────────────────────────────── */
+  .placeholder {
+    background: #FFF4D6;
+    border: 1px dashed #D9A400;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-family: "Courier New", monospace;
+    font-size: 0.85em;
+    color: #8A6A00;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .note-box {
+    background: #FFF8E6;
+    border-left: 4px solid #D9A400;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    color: #6B5400;
+  }
+  .note-box strong { color: #8A6A00; }
+
+  /* ── Typographie de section ──────────────────────────── */
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin: 40px 0 14px;
+    padding-left: 14px;
+    border-left: 4px solid var(--green);
+  }
+  h2:first-of-type { margin-top: 8px; }
+
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin: 24px 0 8px;
+  }
+
+  p { margin-bottom: 14px; color: #2A2F36; }
+
+  ul { margin: 12px 0 18px; padding-left: 4px; list-style: none; }
+  li {
+    position: relative;
+    padding-left: 26px;
+    margin-bottom: 12px;
+    color: #2A2F36;
+  }
+  li::before {
+    content: "";
+    position: absolute;
+    left: 4px; top: 11px;
+    width: 7px; height: 7px;
+    background: var(--green);
+    border-radius: 50%;
+  }
+
+  a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: var(--green); }
+
+  strong { color: var(--navy); }
+
+  /* ── Bandeau highlight (principe directeur) ──────────── */
+  .highlight {
+    background: linear-gradient(135deg, rgba(0,200,150,0.08), rgba(30,58,95,0.05));
+    border: 1px solid rgba(0,200,150,0.25);
+    border-radius: 14px;
+    padding: 24px 26px;
+    margin: 24px 0;
+  }
+  .highlight p { margin: 0; font-size: 1.05rem; }
+  .highlight .big {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+
+  /* ── Tableau services tiers ──────────────────────────── */
+  .service {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    background: #FBFCFD;
+  }
+  .service h3 { margin-top: 0; display: flex; align-items: center; gap: 8px; }
+  .service h3::before {
+    content: "";
+    width: 8px; height: 8px;
+    background: var(--green);
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .service p { font-size: 0.95rem; margin-bottom: 8px; }
+  .service p:last-child { margin-bottom: 0; }
+
+  /* ── Pied de page ────────────────────────────────────── */
+  footer {
+    text-align: center;
+    padding: 32px 20px 48px;
+    color: var(--muted);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.85rem;
+  }
+  footer .brand { color: var(--navy); font-weight: 600; }
+
+  @media (max-width: 480px) {
+    header { padding: 44px 18px 40px; }
+    li { padding-left: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">€</div>
+  <h1>Politique de confidentialité</h1>
+  <p class="subtitle">Application <span class="app-name">Salaire Net &amp; TJM</span></p>
+</header>
+
+<main>
+  <div class="sheet">
+
+    <p class="updated">Dernière mise à jour : 27 mai 2026</p>
+
+    <h2>1. Préambule</h2>
+    <p>
+      La présente politique de confidentialité décrit la manière dont l'application mobile
+      <strong>Salaire Net &amp; TJM</strong> (ci-après « l'Application ») traite les informations
+      de ses utilisateurs. L'Application est éditée par
+      <strong>GROSCLAUDE Rémi</strong> (ci-après « l'Éditeur »).
+    </p>
+    <p>
+      L'Application est un simulateur de salaire net/brut et de tarif journalier moyen (TJM) destiné
+      au marché français. Elle est conçue selon un principe central : <strong>fonctionner entièrement
+      sur votre appareil, sans compte et sans transmission de vos données à l'Éditeur</strong>.
+    </p>
+
+    <h2>2. Le principe : aucune collecte par l'Éditeur</h2>
+    <div class="highlight">
+      <p>
+        <span class="big">L'Application fonctionne 100 % hors ligne.</span>
+        Elle ne crée aucun compte, ne possède aucun serveur, et l'Éditeur ne collecte, ne stocke ni
+        ne transmet aucune de vos données personnelles ou de vos simulations.
+      </p>
+    </div>
+    <p>
+      Toutes les informations que vous saisissez (montants, paramètres de calcul) et tous les
+      résultats générés restent <strong>exclusivement enregistrés dans la mémoire locale de votre
+      appareil</strong>. Ils ne quittent jamais votre téléphone et ne sont accessibles ni à
+      l'Éditeur, ni à aucun tiers par l'intermédiaire de l'Éditeur.
+    </p>
+
+    <h2>3. Données traitées localement sur votre appareil</h2>
+    <p>
+      Pour fonctionner, l'Application enregistre localement, via une base de données interne
+      (Hive), les éléments suivants :
+    </p>
+    <ul>
+      <li><strong>Vos simulations sauvegardées</strong> : les montants saisis, les résultats
+        calculés et la date de création.</li>
+      <li><strong>Vos préférences d'affichage</strong> : par exemple le thème clair/sombre choisi.</li>
+    </ul>
+    <p>
+      Ces données ne sont <strong>jamais transmises</strong>. Elles sont supprimées définitivement
+      lorsque vous effacez les simulations depuis l'Application, ou lorsque vous désinstallez
+      l'Application de votre appareil.
+    </p>
+
+    <h2>4. Services tiers</h2>
+    <p>
+      Bien que l'Éditeur ne collecte aucune donnée, l'Application intègre des services fournis par
+      Google qui, pour leur propre fonctionnement, peuvent traiter certaines informations
+      indépendamment de l'Éditeur. Ces services et leurs propres politiques sont les suivants :
+    </p>
+
+    <div class="service">
+      <h3>Google AdMob — publicité</h3>
+      <p>
+        Pour la version gratuite, l'Application affiche des publicités fournies par Google AdMob.
+        Ce service peut utiliser des identifiants techniques (dont l'identifiant publicitaire de
+        l'appareil) afin d'afficher et de mesurer des annonces.
+      </p>
+      <p>
+        Politique de Google relative à la publicité :
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">
+        policies.google.com/technologies/ads</a>.
+      </p>
+    </div>
+
+    <div class="service">
+      <h3>Google Play Billing — achat « Premium »</h3>
+      <p>
+        L'Application propose un achat unique « Premium » (suppression des publicités et accès à
+        l'export PDF). Cette transaction est intégralement traitée par Google via le service de
+        facturation de Google Play. <strong>L'Éditeur ne reçoit, ne voit et ne stocke aucune donnée
+        bancaire.</strong>
+      </p>
+      <p>
+        Règles de confidentialité de Google :
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+        policies.google.com/privacy</a>.
+      </p>
+    </div>
+
+    <div class="service">
+      <h3>Google Play — demande d'avis</h3>
+      <p>
+        L'Application peut vous proposer, via le mécanisme officiel de Google Play, de laisser un
+        avis. Cette fonctionnalité est gérée par Google ; l'Éditeur n'a accès à aucune donnée
+        nominative à cette occasion.
+      </p>
+    </div>
+
+    <h2>5. Version Premium</h2>
+    <p>
+      L'achat de la version Premium supprime l'affichage des publicités et débloque l'export PDF de
+      vos simulations. Le passage en Premium ne modifie en rien le principe fondamental de
+      l'Application : <strong>aucune donnée n'est collectée par l'Éditeur</strong>, que vous soyez
+      utilisateur gratuit ou Premium. La génération des PDF s'effectue localement sur votre appareil.
+    </p>
+
+    <h2>6. Vos droits</h2>
+    <p>
+      Conformément au Règlement général sur la protection des données (RGPD), vous disposez de
+      droits sur vos données personnelles. Compte tenu du fonctionnement de l'Application :
+    </p>
+    <ul>
+      <li><strong>Droit d'accès et de suppression</strong> : vos données étant stockées uniquement
+        sur votre appareil, vous y avez un accès direct et permanent. Vous pouvez les supprimer à
+        tout moment en effaçant vos simulations ou en désinstallant l'Application.</li>
+      <li><strong>Concernant les services tiers</strong> (publicité, paiement) : ces droits
+        s'exercent directement auprès de Google, via les politiques mentionnées à la section 4.</li>
+    </ul>
+    <p>
+      Pour toute question relative à la présente politique, vous pouvez contacter l'Éditeur à
+      l'adresse : <a href="mailto:developpement.remg@gmail.com">developpement.remg@gmail.com</a>.
+    </p>
+
+    <h2>7. Protection des mineurs</h2>
+    <p>
+      L'Application n'est pas destinée aux enfants de moins de 13 ans et ne collecte pas
+      sciemment de données les concernant.
+    </p>
+
+    <h2>8. Modifications de cette politique</h2>
+    <p>
+      La présente politique peut être mise à jour afin de refléter des évolutions de l'Application
+      ou de la réglementation. Toute modification sera publiée sur cette page, avec mise à jour de
+      la date indiquée en tête de document. Nous vous invitons à la consulter régulièrement.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Éditeur : GROSCLAUDE Rémi<br>
+      Contact : <a href="mailto:developpement.remg@gmail.com">developpement.remg@gmail.com</a>
+    </p>
+
+  </div>
+</main>
+
+<footer>
+  <p><span class="brand">Salaire Net &amp; TJM</span> — Estimation indicative, ne constitue pas un conseil juridique ou fiscal.</p>
+</footer>
+
+</body>
+</html>
